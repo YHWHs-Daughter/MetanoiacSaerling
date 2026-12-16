@@ -13,10 +13,11 @@ My web app offers services to businesses. The services include:
 ## core language: 
 C#, JavaScript, HTML5
 ## Frameworks / Libraries: 
+…
 ## Styling: 
 CSS 
 ## Icons & Fonts: 
-
+…
 ## File Structure
 
 MetanoiacSaerling-project/
